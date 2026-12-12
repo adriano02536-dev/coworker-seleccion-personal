@@ -1,0 +1,122 @@
+{
+ "apiVersion": "2.3.05",
+ "documentationUrl": "https://jobi.cy/apidocs",
+ "unifiedEndpoint": "https://jobicy.com/api/jobs",
+ "migrationNotice": "You are using a legacy API endpoint. We recommend migrating to our new unified Jobs API endpoint at https://jobicy.com/api/jobs. Please update your integration accordingly.",
+ "friendlyNotice": "Thanks for using Jobicy API! Please ensure Jobicy is clearly credited with a direct link to the source, and all application buttons redirect to the original job URL provided in this feed. That’s all! You might be building something amazing, we wish you the best of luck!",
+ "jobCount": 20,
+ "lastUpdate": "2026-11-29T11:29:27+00:00",
+ "nextCursor": "AwAAAABrDLcHAAAAAGsMBLQAAAAAAAKEBXFbnGfrVg1XdrSthsXbWYTqOmnSfZcThZ9-t2-04ODEHhxJ2MV2IT8Evxhm1QOEGpnTdeIkQvgdLCm61NCfH3s",
+ "hasMore": true,
+ "appliedFilters": {
+  "count": 20,
+  "tag": "ai"
+ },
+ "jobs": [
+  {
+   "id": 164889,
+   "url": "https://jobicy.com/jobs/164889-territory-manager-roma-2",
+   "jobSlug": "164889-territory-manager-roma-2",
+   "jobTitle": "Territory Manager (Roma)",
+   "companyName": "Halter",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/fe337305-221.png",
+   "jobIndustry": [
+    "Sales"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobGeo": "Australia",
+   "jobLevel": "Senior",
+   "jobExcerpt": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no&hellip;",
+   "jobDescription": "<h3><strong>About <a href=\"https://jobicy.com/company/halter\" target=\"_blank\" rel=\"noopener\">Halter</a></strong></h3>\n<p>At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no fences. Just a group of cattle walking at their own pace. People say it looks like magic. Our customers are revolutionizing grazing with Halter. It's changing lives and transforming an industry. People join Halter to do meaningful work. By joining us you’ll be solving challenging problems within a talented team and a culture built for high performance. Our team out-think, out-work and out-care. We’re committed to delivering real change in the world - this isn’t easy, and in truth, we love that it’s hard. </p>\n<p>We’re backed to deliver on a mission that matters by Tier 1 investors including <a href=\"https://foundersfund.com\" rel=\"nofollow ugc noopener\" target=\"_blank\">Founders Fund</a>, <a href=\"https://www.bvp.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>Bessemer Venture Partners</u></a>, <a href=\"https://www.bondcap.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">BOND,</a> <a href=\"https://www.dcvc.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>DCVC</u></a>, <a href=\"https://www.blackbird.vc/\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>Blackbird</u></a>, <a href=\"https://www.promusventures.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>Promus Ventures</u></a>, Rocket Lab’s Peter Beck and <a href=\"https://www.icehouseventures.co.nz/?utm_term=icehouse%20ventures&amp;utm_campaign=Brand+Keywords&amp;utm_source=adwords&amp;utm_medium=ppc&amp;hsa_acc=4064636360&amp;hsa_cam=16902737884&amp;hsa_grp=134004309485&amp;hsa_ad=592971340272&amp;hsa_src=g&amp;hsa_tgt=kwd-1082530126230&amp;hsa_kw=icehouse%20ventures&amp;hsa_mt=b&amp;hsa_net=adwords&amp;hsa_ver=3&amp;gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0J0DepRVFDmjQlAkJPbZuQnLSA5UVzUzOXYiPxkjX-SeVa513_BhkaAr-MEALw_wcB\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>Icehouse ventures</u></a>.</p>\n<p>To find out more, visit our <a href=\"https://www.linkedin.com/company/halter-limited\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>LinkedIn</u></a> &amp; <a href=\"https://www.instagram.com/lifeathalter/\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>Instagram</u></a>.</p>\n<h3><strong>About the role:</strong></h3>\n<h3></h3>\n<p>As a Territory Manager at Halter, you will play a critical role in driving business growth and ensuring customer success within your designated territory. You will be responsible for executing sales strategies, building strong customer relationships, and meeting ambitious growth targets, all while acting as Halter’s on-the-ground representative.</p>\n<p>This role requires a proactive and hands-on approach, with a focus on both ex",
+   "pubDate": "2026-11-29T11:29:27+00:00"
+  },
+  {
+   "id": 164888,
+   "url": "https://jobicy.com/jobs/164888-senior-people-business-partner-4",
+   "jobSlug": "164888-senior-people-business-partner-4",
+   "jobTitle": "Senior People Business Partner",
+   "companyName": "Playson",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/6f266d9c-221-1.png",
+   "jobIndustry": [
+    "HR & Recruiting"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobGeo": "Europe",
+   "jobLevel": "Senior",
+   "jobExcerpt": "About the Role We are looking for a Senior People Business Partner who can operate close to the business, work directly with leaders on organisational challenges, and help maintain a high-performance environment without turning the company into a bureaucratic HR machine. To be considered for this specific role, you MUST be a fluent Ukrainian speaker.&hellip;",
+   "jobDescription": "<p><strong>About the Role</strong></p>\n<p>We are looking for a<strong> Senior People Business Partner </strong>who can operate close to the business, work directly with leaders on organisational challenges, and help maintain a high-performance environment without turning the company into a bureaucratic HR machine.</p>\n<p><strong>To be considered for this specific role, you MUST be a fluent Ukrainian speaker.</strong></p>\n<p>This role is not about running HR processes for the sake of process. We are looking for someone who can:</p>\n<ul>\n<li>\n<p>Help leaders make strong people decisions</p>\n</li>\n<li>\n<p>Maintain high talent quality</p>\n</li>\n<li>\n<p>Identify organisational risks early</p>\n</li>\n<li>\n<p>Ensure leadership, hiring, and performance problems do not silently accumulate over time.</p>\n</li>\n</ul>\n<p><strong>Key Responsibilities</strong></p>\n<ul>\n<li>\n<p>Partner with leaders on hiring, team structure, organisational effectiveness, performance, ownership gaps, and delivery risks.</p>\n</li>\n<li>\n<p>Push discussions toward decisions and outcomes instead of endless alignment loops.</p>\n</li>\n<li>\n<p>Help leaders define what “strong” actually means for critical roles and challenge weak hiring compromises.</p>\n</li>\n<li>\n<p>Support leaders in addressing underperformance early and directly.</p>\n</li>\n<li>\n<p>Identify early organisational signals such as leadership gaps, burnout, unhealthy dependencies, misalignment, or execution risks.</p>\n</li>\n<li>\n<p>Help improve feedback quality, leadership practices, and decision consistency across teams.</p>\n</li>\n<li>\n<p>Support practical and scalable organisational approaches instead of overcomplicated HR frameworks.</p>\n</li>\n<li>\n<p>Contribute to improving internal documentation, operational clarity, and AI-supported People knowledge infrastructure over time.</p>\n</li>\n</ul>\n<p><em>This role is not:</em></p>\n<ul>\n<li>\n<p>an employee support hotline;</p>\n</li>\n<li>\n<p>a process coordinator;</p>\n</li>\n<li>\n<p>a “culture activities” owner;</p>\n</li>\n<li>\n<p>a passive mediator avoiding uncomfortable conversations;</p>\n</li>\n<li>\n<p>or someone hiding behind frameworks instead of making judgment calls.</p>\n</li>\n</ul>\n<p><em>The goal of the role is not to centralise ownership inside the People function.</em></p>\n<p>We expect PBPs to strengthen leadership capability, improve decision quality, and help leaders become more effective and self-sufficient over time.</p>\n<p><em>We value:</em></p>\n<ul>\n<li>\n<p>clarity over ambiguity;</p>\n</li>\n<li>\n<p>direct communication over corporate politeness;</p>\n</li>\n<li>\n<p>speed with accountability;</p>\n</li>\n<li>\n<p>impact over activity.</p>\n</li>\n</ul>\n<p><strong>Requirements</strong></p>\n<ul>\n<li>\n<p>5+ years of experience in HRBP, Head of People, HRD, organisational partnership, or similar leadership-facing roles.</p>\n</li>\n<li>\n<p>Strong experience working with leaders in fast-moving environments.</p>\n</li>\n<li>\n<p>Ability to challenge stakeholders directly, construct",
+   "pubDate": "2026-11-29T11:28:10+00:00"
+  },
+  {
+   "id": 164887,
+   "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
+   "jobSlug": "164887-manual-qa-engineer-game-client-3",
+   "jobTitle": "Manual QA Engineer (Game Client)",
+   "companyName": "Playson",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/6f266d9c-221-1.png",
+   "jobIndustry": [
+    "QA & Testing"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobGeo": "Europe",
+   "jobLevel": "Any",
+   "jobExcerpt": "Playson is a leading online gaming supplier, founded in 2012, which has developed worldwide recognition in the industry. We offer complete gaming solutions based on the latest technologies and detailed market analysis for the leading iGaming operators. We are seeking a highly skilled Manual QA Engineer to join our Game Client squad with a robust&hellip;",
+   "jobDescription": "<p><a href=\"https://jobicy.com/company/playson\" target=\"_blank\" rel=\"noopener\">Playson</a> is a leading online gaming supplier, founded in 2012, which has developed worldwide recognition in the industry. We offer complete gaming solutions based on the latest technologies and detailed market analysis for the leading iGaming operators. </p>\n\n<p>We are seeking a highly skilled <strong>Manual</strong> <strong>QA Engineer</strong> to join our <strong>Game Client</strong> squad with a robust understanding of QA theory and agile methodologies. The ideal candidate will have a background in iGaming or general game development, and will be responsible for ensuring the highest quality of our products.</p>\n\n<p><strong>What will you be doing?:</strong></p>\n<ul>\n<li>\n<p>Develop and execute comprehensive test plans, test cases, and test scripts;</p>\n</li>\n<li>\n<p>Perform manual, functional, regression, mobile, and cross-browser testing to ensure a seamless user experience;</p>\n</li>\n<li>\n<p>Document and track software defects, collaborating closely with developers to resolve issues;</p>\n</li>\n<li>\n<p>Execute testing in a client/server architecture environment;</p>\n</li>\n<li>\n<p>Maintain and improve established workflows and procedures within agile teams;</p>\n</li>\n<li>\n<p>Integrate and utilize continuous integration (CI) tools such as Jenkins and GitHub Actions to streamline the testing process;</p>\n</li>\n<li>\n<p>Collaborate closely with cross-functional team members (including mathematicians, sound producers, artists, designers, and animators) to identify, troubleshoot, and resolve issues.</p>\n</li>\n</ul>\n<p><strong>Required Skills and Experience:</strong></p>\n<ul>\n<li>\n<p><strong>Upper-Intermediate (B2) English or above</strong></p>\n</li>\n<li>\n<p>4+ years of experience in manual testing;</p>\n</li>\n<li>\n<p>Strong knowledge of QA theory and agile methodologies;</p>\n</li>\n<li>\n<p>Experience in iGaming development or game development in general;</p>\n</li>\n<li>\n<p>Proficient in manual, functional, and regression testing methodologies;</p>\n</li>\n<li>\n<p>Proven experience with mobile and cross-browser testing;</p>\n</li>\n<li>\n<p>Excellent analytical skills with attention to detail and a strong overall vision;</p>\n</li>\n<li>\n<p>Practical experience in writing detailed test documentation;</p>\n</li>\n<li>\n<p>Familiarity with testing client/server architectures;</p>\n</li>\n<li>\n<p>Experience working with tools like BrowserStack or similar services;</p>\n</li>\n<li>\n<p>Hands-on experience with automation testing frameworks (e.g., Selenium, Playwright, Jest, Pytest);</p>\n</li>\n<li>\n<p>Basic proficiency in Python and/or JavaScript;</p>\n</li>\n<li>\n<p>Experience testing APIs using tools such as Postman or similar;</p>\n</li>\n<li>\n<p>Experience with Zephyr and/or TestRail.</p>\n</li>\n</ul>\n<p><strong>Would be beneficial to know:</strong></p>\n<ul>\n<li>\n<p>Familiarity with observability systems like DataDog and Grafana;</p>\n</li>\n<li>\n<p>Experience working with Databases, including SQ",
+   "pubDate": "2026-11-29T11:27:56+00:00"
+  },
+  {
+   "id": 164886,
+   "url": "https://jobicy.com/jobs/164886-senior-treasury-product-control-analyst",
+   "jobSlug": "164886-senior-treasury-product-control-analyst",
+   "jobTitle": "Senior Treasury Product Control Analyst",
+   "companyName": "Monzo",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/5b4c0ec3-221.jpg",
+   "jobIndustry": [
+    "Finance & Accounting"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobGeo": "UK",
+   "jobLevel": "Senior",
+   "jobExcerpt": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint&hellip;",
+   "jobDescription": "<p><strong><em>🚀 We’re on a mission to make money work for everyone.</em></strong></p>\n<p>We’re waving goodbye to the complicated and confusing ways of traditional banking.</p>\n<p>After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as <a href=\"https://monzo.com/current-account/personal\" rel=\"nofollow ugc noopener\" target=\"_blank\">personal</a> and <a href=\"https://monzo.com/business-banking\" rel=\"nofollow ugc noopener\" target=\"_blank\">business</a> bank accounts, we offer <a href=\"https://monzo.com/current-account/joint-account\" rel=\"nofollow ugc noopener\" target=\"_blank\">joint accounts</a>, <a href=\"https://monzo.com/current-account/16-17\" rel=\"nofollow ugc noopener\" target=\"_blank\">accounts for 16-17 year olds</a>, a <a href=\"https://monzo.com/current-account/under-16s\" rel=\"nofollow ugc noopener\" target=\"_blank\">free kids account</a> and <a href=\"https://monzo.com/flex\" rel=\"nofollow ugc noopener\" target=\"_blank\">credit cards</a> in the UK, with more exciting things to come beyond. Our UK customers can also <a href=\"https://monzo.com/savings\" rel=\"nofollow ugc noopener\" target=\"_blank\">save</a>, <a href=\"https://monzo.com/investments\" rel=\"nofollow ugc noopener\" target=\"_blank\">invest </a>and <a href=\"https://monzo.com/pensions\" rel=\"nofollow ugc noopener\" target=\"_blank\">combine their pensions</a> with us. </p>\n<p>With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!</p>\n<p>We’re not only about selling products - we want to solve problems and change lives through <a href=\"https://jobicy.com/company/monzo\" target=\"_blank\" rel=\"noopener\">Monzo</a>.</p>\n<hr>\n<p>📍London/UK Remote | 💰 £56,100 - 68,000 (depending on your experience) + Incentive Award tied to your performance + <a href=\"https://monzo.com/careers/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Benefits</a> </p>\n<p><strong>⭐ Our Finance team</strong></p>\n<p>We're looking for a highly proactive, enthusiastic and commercially-minded Treasury product control analyst to join our Financial operations &amp; control team. This role would be well suited to a qualified accountant looking for a first-time move from practice to industry and/or who has an understanding of Treasury products in the context of a banking environment. This understanding includes but is not exhaustive to Treasury investment securities, derivative instruments (interest rate swaps and FX forwards), hedge accounting and financial reporting.</p>\n<p>We have some really exciting challenges coming up like continued expansion into the European Union, growing our customer base, keep growing our lending business and adding to our marketplace. This all leads to exciting Treasury activity to support this growth whilst managing risk. You’ll work on scaling Monzo in a controlled way, while helping us optimise our financial",
+   "pubDate": "2026-11-29T11:25:54+00:00",
+   "salaryMin": 56100,
+   "salaryMax": 68000,
+   "salaryCurrency": "GBP",
+   "salaryPeriod": "yearly"
+  },
+  {
+   "id": 164885,
+   "url": "https://jobicy.com/jobs/164885-senior-manager-supplier-performance-vulnerable-customers",
+   "jobSlug": "164885-senior-manager-supplier-performance-vulnerable-customers",
+   "jobTitle": "Senior Manager, Supplier Performance (Vulnerable Customers)",
+   "companyName": "Monzo",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2025/06/5b4c0ec3-221.jpg",
+   "jobIndustry": [
+    "Product & Operations"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobGeo": "UK",
+   "jobLevel": "Director",
+   "jobExcerpt": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint&hellip;",
+   "jobDescription": "<p><strong><em>🚀 We’re on a mission to make money work for everyone.</em></strong></p>\n<p>We’re waving goodbye to the complicated and confusing ways of traditional banking.</p>\n<p>After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as <a href=\"https://monzo.com/current-account/personal\" rel=\"nofollow ugc noopener\" target=\"_blank\">personal</a> and <a href=\"https://monzo.com/business-banking\" rel=\"nofollow ugc noopener\" target=\"_blank\">business</a> bank accounts, we offer <a href=\"https://monzo.com/current-account/joint-account\" rel=\"nofollow ugc noopener\" target=\"_blank\">joint accounts</a>, <a href=\"https://monzo.com/current-account/16-17\" rel=\"nofollow ugc noopener\" target=\"_blank\">accounts for 16-17 year olds</a>, a <a href=\"https://monzo.com/current-account/under-16s\" rel=\"nofollow ugc noopener\" target=\"_blank\">free kids account</a> and <a href=\"https://monzo.com/flex\" rel=\"nofollow ugc noopener\" target=\"_blank\">credit cards</a> in the UK, with more exciting things to come beyond. Our UK customers can also <a href=\"https://monzo.com/savings\" rel=\"nofollow ugc noopener\" target=\"_blank\">save</a>, <a href=\"https://monzo.com/investments\" rel=\"nofollow ugc noopener\" target=\"_blank\">invest </a>and <a href=\"https://monzo.com/pensions\" rel=\"nofollow ugc noopener\" target=\"_blank\">combine their pensions</a> with us. </p>\n<p>With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!</p>\n<p>We’re not only about selling products - we want to solve problems and change lives through <a href=\"https://jobicy.com/company/monzo\" target=\"_blank\" rel=\"noopener\">Monzo</a>.</p>\n<hr>\n<p>📍London/Cardiff/UK Remote | 💰£68,400-86,550 + equity + Incentive Awards tied to your performance + <a href=\"https://monzo.com/careers/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Benefits</a> ✨</p>\n<p><strong>Our Customer Operations &amp; Specialist Services teams⭐</strong></p>\n<p>Outsourcing is key to enabling Monzo to meet its mission of making money work for everyone, as well as driving a cost efficient operation and delivering excellent customer service. We're looking for someone with experience specifically in the Vulnerable Customer domain.</p>\n<p>We are changing how we manage our relationships with our outsourcing partners by driving more responsibility and accountability through our Monzo domain leaders. We need a brilliant Seniors Managers to join this new oversight team, reporting directly to the Directors within each business area. </p>\n<p>Partner management is moving right into the heart of our domains. You will be our eyes and ears on the ground, making sure our offshore outsource partners feel like a true extension of Monzo and not just an outsourced supplier. We ensure our partners are set up for success and deliver fantastic customer service.</p>\n<p><strong><b",
+   "pubDate": "2026-11-29T11:25:40+00:00",
+   "salaryMin": 68400,
+   "salaryMax": 86550,
+   "salaryCurrency": "GBP",
+   "salaryPeriod": "yearly"
+  }
+ ],
+ "statusCode": 200,
+ "success": true
+}

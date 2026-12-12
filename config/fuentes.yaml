@@ -1,0 +1,13 @@
+# Fuentes públicas sin login. Se verifican en vivo en F3.
+consultas: ["ai engineer", "llm engineer", "agent engineer", "automation ai", "junior ai", "ai automation", "prompt engineer", "ai implementation"]
+tope_resultados_por_fuente: 50
+fuentes:
+  remotive: {habilitada: true}
+  remoteok: {habilitada: true}
+  himalayas: {habilitada: true}
+  jobicy: {habilitada: true}
+  getonbrd: {habilitada: true}
+  wwr: {habilitada: true}
+  arbeitnow: {habilitada: true}
+  ats: {habilitada: true, watchlist: {greenhouse: [], lever: [], ashby: []}}
+  linkedin_guest: {habilitada: false, max_paginas: 2}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+# Datos personales y salidas: nunca se versionan
+config/perfil.yaml
+config/cv_maestro*.md
+data/
+salidas/
+*.log

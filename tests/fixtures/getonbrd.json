@@ -1,0 +1,556 @@
+{
+ "data": [
+  {
+   "id": "senior-full-stack-engineer-ai-prect-ai-remote",
+   "type": "job",
+   "attributes": {
+    "title": "Senior Full-Stack Engineer (AI)",
+    "description_headline": "Qualifications and requirements",
+    "description": "<ul><li>6+ years building web products, including at least one you built and ran end to end.</li><li>Strong TypeScript, Next.js and Postgres.</li><li>Has built with language-model APIs or AI agents in production.</li><li>Good spoken and written English. You will talk to the founders every day.</li><li>At least 5 hours a day overlapping US Eastern time.</li></ul>",
+    "projects": "<p>We're building Consol, an operating system for small and mid-size freight forwarders. AI teammates do the desk work (quotes, follow-ups, customer updates, document checks) and the owner approves what goes out. It is live with real users today. We trade under Prect (prect.ai).</p><p>The founders come from freight: 18 years in forwarding on the sales side, plus an operations partner. We know the buyers personally. We need the person who owns the technology.</p>",
+    "functions_headline": "Job functions",
+    "functions": "<ul><li>Own the codebase and decide how things are built.</li><li>First three weeks: bring the code into one GitHub repo, set up a test environment and a proper release process.</li><li>Then build features with us week by week: quoting, email and voice workflows, CRM write-back, customer portal.</li><li>Keep customer data safe: each forwarder sees only its own data.</li><li>Review and direct AI-written code. A lot of ours is, and we need someone senior deciding what is good enough to ship.</li></ul>",
+    "benefits_headline": "Conditions",
+    "benefits": "<ul><li>Fully remote, contract, full-time hours, paid monthly in USD.</li><li>We start with a paid 3-week project, then move to a monthly contract if it works for both sides.</li><li>You work directly with the founders and have the final say on technical decisions.</li><li>Everything you build belongs to the company.</li></ul>",
+    "desirable_headline": "Desirable skills",
+    "desirable": "<ul><li>Supabase and Vercel experience.</li><li>Voice agents, Gmail or Microsoft 365, HubSpot integrations.</li><li>Freight or logistics background.</li></ul>",
+    "remote": true,
+    "remote_modality": "remote_local",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "en",
+    "category_name": "Machine Learning & AI",
+    "perks": [
+     "equity_offered",
+     "flexible_hours",
+     "computer_provided",
+     "personal_coaching",
+     "informal_dresscode"
+    ],
+    "min_salary": 3000,
+    "max_salary": 4500,
+    "published_at": 1795574203,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 83,
+    "location_regions": {
+     "data": [
+      {
+       "id": 9,
+       "type": "location_region"
+      },
+      {
+       "id": 6,
+       "type": "location_region"
+      }
+     ]
+    },
+    "location_tenants": {
+     "data": [
+      {
+       "id": 282,
+       "type": "location_tenant"
+      },
+      {
+       "id": 64,
+       "type": "location_tenant"
+      },
+      {
+       "id": 153,
+       "type": "location_tenant"
+      }
+     ]
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 51,
+       "type": "tag"
+      },
+      {
+       "id": 259,
+       "type": "tag"
+      },
+      {
+       "id": 762,
+       "type": "tag"
+      },
+      {
+       "id": 7279,
+       "type": "tag"
+      },
+      {
+       "id": 86597,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "prect-ai",
+      "type": "company",
+      "attributes": {
+       "name": "Prect.ai",
+       "description": "First engineer at an AI startup for freight forwarders. Own the codebase: Next.js, TypeScript, Supabase. Fully remote, paid in USD, English.",
+       "long_description": "",
+       "projects": null,
+       "benefits": "<ul><li>Fully remote, contract, full-time hours, paid monthly in USD.</li><li>We start with a paid 3-week project, then move to a monthly contract if it works for both sides.</li><li>You work directly with the founders and have the final say on technical decisions.</li><li>Everything you build belongs to the company.</li></ul>",
+       "web": "http://www.prect.ai",
+       "twitter": null,
+       "github": null,
+       "facebook": null,
+       "angellist": null,
+       "country": "GB",
+       "response_time_in_days": {
+        "min": null,
+        "max": null
+       },
+       "logo": "https://getonbrd-prod.s3.amazonaws.com/uploads/users/logo/21352/prect-logo.png"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/senior-full-stack-engineer-ai-prect-ai-remote"
+   }
+  },
+  {
+   "id": "ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago",
+   "type": "job",
+   "attributes": {
+    "title": "AI Engineer – AWS / Amazon Bedrock",
+    "description_headline": "🎯 Requisitos técnicos",
+    "description": "<ul><li>Experiencia sólida en desarrollo con Python y pruebas automatizadas.</li><li>Experiencia comprobable desarrollando e implementando agentes de IA generativa en ambientes productivos.</li><li>Conocimientos de LLM, RAG, integración de herramientas (tool calling) y evaluación de respuestas.</li><li>Experiencia trabajando con AWS, especialmente servicios serverless, mensajería asíncrona, APIs e IAM.</li><li>Experiencia con Amazon Bedrock.</li><li>Manejo de Terraform para infraestructura como código (IaC).</li><li>Experiencia en observabilidad, monitoreo y trazabilidad de soluciones de IA.</li><li>Conocimientos de seguridad en aplicaciones e integraciones cloud.</li></ul><p>Profesionales con experiencia práctica construyendo soluciones de IA generativa, que comprendan el ciclo completo de desarrollo de agentes inteligentes, desde su diseño e integración hasta su despliegue, monitoreo y optimización en producción.</p><p>Valoramos la autonomía técnica, capacidad de resolución de problemas y experiencia en entornos cloud AWS.</p>",
+    "projects": "En BC Tecnología nos encontramos en búsqueda de un AI Engineer con experiencia en AWS e Inteligencia Artificial Generativa, para integrarse a un importante proyecto tecnológico enfocado en el diseño, desarrollo e implementación de agentes inteligentes. Buscamos un profesional con sólidos conocimientos en Python, LLM, Amazon Bedrock y arquitecturas serverless, capaz de desarrollar soluciones de IA escalables, seguras e integradas con plataformas de mensajería y sistemas empresariales.",
+    "functions_headline": "💻 Principales funciones",
+    "functions": "<ul><li>Diseñar, desarrollar e implementar agentes de Inteligencia Artificial utilizando Python y servicios AWS.</li><li>Construir agentes basados en LLM que utilicen herramientas (tools), bases de conocimiento y arquitecturas RAG.</li><li>Trabajar con Amazon Bedrock para implementar soluciones de IA generativa.</li><li>Desarrollar servicios de mensajería asíncrona e integrar agentes con APIs, canales digitales y sistemas internos.</li><li>Diseñar y gestionar prompts, guardrails y mecanismos de memoria de los agentes.</li><li>Implementar y mantener infraestructura como código utilizando Terraform.</li><li>Desarrollar mecanismos de observabilidad, monitoreo y trazabilidad de agentes de IA.</li><li>Evaluar la calidad de las respuestas, optimizar el comportamiento de los agentes y asegurar su correcto funcionamiento en producción.</li><li>Aplicar buenas prácticas de seguridad y automatización de pruebas.</li></ul>",
+    "benefits_headline": "",
+    "benefits": "",
+    "desirable_headline": "⭐ Conocimientos deseables",
+    "desirable": "<ul><li>Amazon Bedrock AgentCore.</li><li>Frameworks de agentes como LangGraph o Strands Agents.</li><li>Integración con WhatsApp Business u otros canales de mensajería.</li><li>Evaluación automatizada de agentes de IA.</li><li>Arquitecturas multi-tenant.</li><li>CI/CD, Docker y tecnologías de contenedores.</li></ul>",
+    "remote": false,
+    "remote_modality": "hybrid",
+    "remote_zone": null,
+    "countries": [
+     "Chile"
+    ],
+    "lang": "lang_not_specified",
+    "category_name": "Machine Learning & AI",
+    "perks": [],
+    "min_salary": null,
+    "max_salary": null,
+    "published_at": 1795121520,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 22,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": []
+    },
+    "location_cities": {
+     "data": [
+      {
+       "id": 1,
+       "type": "location_city"
+      }
+     ]
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 18,
+       "type": "tag"
+      },
+      {
+       "id": 629,
+       "type": "tag"
+      },
+      {
+       "id": 1028,
+       "type": "tag"
+      },
+      {
+       "id": 1617,
+       "type": "tag"
+      },
+      {
+       "id": 3893,
+       "type": "tag"
+      },
+      {
+       "id": 36838,
+       "type": "tag"
+      },
+      {
+       "id": 39641,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "bctecnologia",
+      "type": "company",
+      "attributes": {
+       "name": "BC Tecnología",
+       "description": "Somos una consultora de TI con personal experto en diferentes áreas de tecnología.",
+       "long_description": "<p>Somos una consultora de Servicios IT. Administramos portafolio, desarrollamos proyectos, realizamos outsourcing y selección de profesionales.</p><p>Creamos equipos de trabajos ágiles para áreas de Infraestructura Tecnología, Desarrollo de Software y Unidades de Negocio, en clientes de servicios financieros, seguros, retail y gobierno.</p><p>Desde hace 6 años diseñamos soluciones acorde a las necesidades de nuestros clientes. Nuestras principales áreas de negocio son:</p><p>- Consultoría y diseño de soluciones.<br>- Formación de equipos de trabajo, outsourcing de personal.<br>- Desarrollo de proyectos.<br>- Servicios de soporte y administración IT </p><p>Tenemos un enfoque claro en el cliente, metodologías ágiles, cambio organizacional y desarrollo de productos. </p>",
+       "projects": "<div>En BC Tecnología gestionamos portafolios, desarrollamos proyectos y ofrecemos servicios de outsourcing y selección de profesionales para clientes de sectores como servicios financieros, seguros, retail y gobierno. Participarás en iniciativas estratégicas de transformación digital para LATAM Airlines, una organización líder en la industria aeronáutica, en un entorno que combina trabajo remoto con presencia ocasional en oficina. Serás parte de la Gerencia de Arquitectura, colaborando en la definición de la arquitectura empresarial y su evolución ante cambios tecnológicos y de negocio, asegurando alineación con la estrategia corporativa y con estándares de gobernanza.</div>",
+       "benefits": "<div>En BC Tecnología promovemos un ambiente de trabajo colaborativo que valora el compromiso y el aprendizaje constante. Nuestra cultura se orienta al crecimiento profesional a través de la integración y el intercambio de conocimientos entre equipos.</div><div>La modalidad híbrida que ofrecemos, ubicada en Las Condes, permite combinar la flexibilidad del trabajo remoto con la colaboración presencial, facilitando un mejor equilibrio y dinamismo laboral.</div><div>Participarás en proyectos innovadores con clientes de alto nivel y sectores diversos, en un entorno que fomenta la inclusión, el respeto y el desarrollo técnico y profesional.</div>",
+       "web": "http://www.bctecnologia.com",
+       "twitter": "",
+       "github": "",
+       "facebook": "",
+       "angellist": "",
+       "country": "CL",
+       "response_time_in_days": {
+        "min": 5,
+        "max": 19
+       },
+       "logo": "https://getonbrd-prod.s3.amazonaws.com/uploads/users/logo/9458/Copia_de_logo.png"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago"
+   }
+  },
+  {
+   "id": "senior-ai-engineer-niuro-remote-78bc",
+   "type": "job",
+   "attributes": {
+    "title": "Senior AI Engineer",
+    "description_headline": "Experience and Skills",
+    "description": "<ul><li>Senior engineer with 10+ years of software engineering experience, including at least 2 years building and operating LLM-based systems in production.</li><li>C1 English level or higher.</li><li>Advanced Python experience as a primary language for at least 3 years, including FastAPI, backend development, REST APIs, microservices, and API design.</li><li>Production experience with LLMs and providers including OpenAI, Anthropic, Amazon Bedrock, Azure OpenAI, and provider fallbacks.</li><li>Experience designing and operating RAG and agent architectures, including context management, caching, prompt engineering, and model monitoring.</li><li>Experience with LLM evaluation using golden datasets, metrics, A/B testing, and safe changes to models, prompts, and embeddings.</li><li>Experience deploying and operating services on AWS, with CI/CD, infrastructure as code, cloud deployment, cloud monitoring, and production operations.</li><li>Strong machine learning, statistics, testing, static analysis, linters, pre-commit hooks, and security architecture fundamentals.</li><li>Experience implementing agent permissions, data isolation, PII protection, and decision traceability for sensitive data systems.</li><li>Hands-on experience with Vector Databases, Semantic Search, Observability, Python Asyncio, API Resilience, Distributed Systems, solid.</li></ul><h3>Skills</h3><ul><li>Python</li><li>FastAPI</li><li>LLMs</li><li>REST APIs</li><li>Microservices</li><li>Cloud Deployment</li><li>CI/CD</li><li>Infrastructure as Code</li><li>Production Operations</li><li>RAG</li><li>Agent Architectures</li><li>LLM Evaluation</li><li>AWS</li><li>Azure</li><li>OpenAI</li><li>Anthropic</li><li>Amazon Bedrock</li><li>Azure OpenAI</li><li>Provider Fallbacks</li><li>API Design</li><li>Cloud Monitoring</li><li>Data Isolation</li><li>PII Protection</li><li>Decision Traceability</li><li>Testing</li><li>Static Analysis</li><li>Golden Datasets</li><li>A/B Testing</li><li>Pre-commit Hooks</li><li>Linters</li><li>Agent Permissions</li><li>Backend Development</li><li>Machine Learning</li><li>Statistics</li><li>Caching</li><li>Context Management</li><li>Prompt Engineering</li><li>Model Monitoring</li><li>Security Architecture</li><li>Embeddings</li><li>Vector Databases</li><li>Semantic Search</li><li>Observability</li><li>Python Asyncio</li><li>API Resilience</li><li>Distributed Systems</li><li>solid</li></ul>",
+    "projects": "As a Senior AI Engineer, you will design, build, and operate production AI systems, including LLM applications, retrieval pipelines, and agent-based workflows. You will work hands-on across backend services, APIs, evaluation, cloud deployment, and production reliability. You will own technical decisions from implementation through operation, balancing quality, cost, latency, security, and maintainability. Your work will support sensitive tax-related data, requiring strong controls for PII, agent permissions, data isolation, and decision traceability. This remote role is open to candidates based in LATAM, excluding Argentina and Brazil.",
+    "functions_headline": "Key Responsibilities",
+    "functions": "<ul><li>Design, build, and improve AI-driven systems, including agent workflows, retrieval pipelines, and deterministic tools.</li><li>Develop and integrate AI capabilities through REST APIs, FastAPI services, and backend microservices.</li><li>Define and run evaluations and experiments to improve LLM quality, cost, latency, and reliability.</li><li>Design retrieval strategies, context management, prompt stability, caching, and provider fallback mechanisms.</li><li>Debug, refactor, stabilize, deploy, and monitor production AI services using CI/CD and infrastructure as code.</li><li>Establish engineering controls for AI-assisted development, including tests, code review, static checks, and CI gates.</li><li>Design agent permissions, data isolation, PII safeguards, and traceability for what agents access, decide, and do.</li><li>Own technical decisions and long-term reliability, anticipate risks, reduce technical debt, and communicate trade-offs clearly to stakeholders.</li></ul>",
+    "benefits_headline": "Benefits",
+    "benefits": "<p>We provide the opportunity to participate in impactful and technically rigorous industrial data projects that drive innovation and professional growth. Our work environment emphasizes technical excellence, collaboration, and continuous innovation.</p><p>Niuro supports a 100% remote work model, allowing flexibility in work location globally. We invest in career development through ongoing training programs and leadership opportunities, ensuring continuous growth and success.</p><p>Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members.</p><p>Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from a strong administrative support infrastructure that enables you to focus on impactful work without distraction.</p>",
+    "desirable_headline": "Nice to Have",
+    "desirable": "<ul><li>C#</li><li>.NET</li><li>LangGraph</li><li>LlamaIndex</li><li>LangChain</li><li>MCP</li><li>Docker</li><li>Kubernetes</li><li>ECS</li><li>CloudWatch</li><li>Prometheus</li><li>Grafana</li><li>Semantic Search</li><li>Embeddings</li><li>Vector Databases</li><li>Textract</li><li>Azure Document Intelligence</li><li>pytest</li><li>Playwright</li><li>RabbitMQ</li><li>Kafka</li><li>Redis</li><li>FastMCP</li><li>Infrastructure Security</li><li>SBOM</li><li>Dependency Scanning</li><li>Load Testing</li><li>Event-Driven Architecture</li><li>Containerization</li><li>Observability</li><li>Langfuse</li><li>LangSmith</li><li>MLflow</li><li>pgvector</li><li>Document AI</li><li>OCR</li><li>Stress Testing</li></ul>",
+    "remote": true,
+    "remote_modality": "remote_local",
+    "remote_zone": null,
+    "countries": [
+     "Remote"
+    ],
+    "lang": "en",
+    "category_name": "Machine Learning & AI",
+    "perks": [],
+    "min_salary": null,
+    "max_salary": null,
+    "published_at": 1795808960,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 16,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": [
+      {
+       "id": 28,
+       "type": "location_tenant"
+      },
+      {
+       "id": 1,
+       "type": "location_tenant"
+      },
+      {
+       "id": 6,
+       "type": "location_tenant"
+      },
+      {
+       "id": 24,
+       "type": "location_tenant"
+      },
+      {
+       "id": 27,
+       "type": "location_tenant"
+      },
+      {
+       "id": 29,
+       "type": "location_tenant"
+      },
+      {
+       "id": 140,
+       "type": "location_tenant"
+      },
+      {
+       "id": 145,
+       "type": "location_tenant"
+      },
+      {
+       "id": 7,
+       "type": "location_tenant"
+      },
+      {
+       "id": 211,
+       "type": "location_tenant"
+      },
+      {
+       "id": 31,
+       "type": "location_tenant"
+      },
+      {
+       "id": 225,
+       "type": "location_tenant"
+      },
+      {
+       "id": 3,
+       "type": "location_tenant"
+      },
+      {
+       "id": 20,
+       "type": "location_tenant"
+      },
+      {
+       "id": 21,
+       "type": "location_tenant"
+      }
+     ]
+    },
+    "location_cities": {
+     "data": []
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 18,
+       "type": "tag"
+      },
+      {
+       "id": 422,
+       "type": "tag"
+      },
+      {
+       "id": 628,
+       "type": "tag"
+      },
+      {
+       "id": 829,
+       "type": "tag"
+      },
+      {
+       "id": 887,
+       "type": "tag"
+      },
+      {
+       "id": 1028,
+       "type": "tag"
+      },
+      {
+       "id": 38307,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "niuro",
+      "type": "company",
+      "attributes": {
+       "name": "Niuro",
+       "description": "Niuro connects projects with elite tech teams, collaborating with leading U.S. companies. Our mission is to simplify global talent acquisition through innovative solutions that maximize efficiency and quality.",
+       "long_description": "<p>Niuro empowers projects by providing autonomous, high-performance tech teams, specialized in partnering with top-tier U.S. companies. We offer continuous professional growth opportunities, training in technical and soft skills, and leadership development to ensure success in innovative and challenging projects. Additionally, we handle all administrative tasks, including hiring, payments, and training, allowing our teams to focus on delivering exceptional results. Our priority is to foster a collaborative environment where talent can grow and reach its full potential.</p>",
+       "projects": "<p>Niuro connects projects with elite tech teams and partners with top-tier U.S. companies. We specialize in providing autonomous, high-performance engineering teams and managing all administrative tasks so engineers can focus on delivering impactful results. Our mission is to simplify global talent acquisition through innovative solutions that maximize efficiency and quality, while offering continuous professional growth, technical and soft skills training, and leadership development. This role sits in a 100% remote, globally distributed environment, with opportunities to work on challenging industrial data projects and contribute to long-term collaborations with major U.S. clients.</p>",
+       "benefits": "<p>We provide the opportunity to participate in impactful and technically rigorous industrial data projects that drive innovation and professional growth. Our work environment emphasizes technical excellence, collaboration, and continuous innovation.</p><p>Niuro supports a 100% remote work model, allowing flexibility in work location globally. We invest in career development through ongoing training programs and leadership opportunities, ensuring continuous growth and success.</p><p>Upon successful completion of the initial contract, there is potential for long-term collaboration and stable, full-time employment, reflecting our long-term commitment to our team members.</p><p>Joining Niuro means becoming part of a global community dedicated to technological excellence and benefiting from a strong administrative support infrastructure that enables you to focus on impactful work without distraction.</p>",
+       "web": "https://niuro.io/",
+       "twitter": "",
+       "github": "",
+       "facebook": "",
+       "angellist": "",
+       "country": "CL",
+       "response_time_in_days": {
+        "min": 4,
+        "max": 16
+       },
+       "logo": "https://getonbrd-prod.s3.amazonaws.com/uploads/users/logo/16033/logoHD.png"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/senior-ai-engineer-niuro-remote-78bc"
+   }
+  },
+  {
+   "id": "ai-engineer-aws-bc-tecnologia-santiago",
+   "type": "job",
+   "attributes": {
+    "title": "AI Engineer (AWS)",
+    "description_headline": "Requisitos",
+    "description": "<p>Buscamos profesionales con experiencia práctica construyendo soluciones de IA Generativa, capacidad para diseñar arquitecturas escalables y foco en calidad, seguridad y operación productiva.</p><ul><li>Experiencia sólida desarrollando con Python.</li><li>Experiencia con testing automatizado.</li><li>Experiencia trabajando con LLMs y agentes de IA en producción.</li><li>Conocimientos de RAG, tool use y evaluación de agentes.</li><li>Experiencia con servicios de AWS Serverless.</li><li>Manejo de mensajería asíncrona, APIs e IAM.</li><li>Experiencia utilizando Terraform.</li><li>Conocimientos de monitoreo, observabilidad y trazabilidad.</li></ul><p>Valoramos además una mentalidad orientada a resultados, buen criterio para asegurar calidad en la operación, comunicación efectiva para coordinar integraciones y un enfoque responsable en seguridad y mejora continua.</p>",
+    "projects": "En BC Tecnología buscamos integrar un/a AI Engineer para un proyecto orientado al diseño, desarrollo y operación de soluciones de Inteligencia Artificial Generativa y agentes de IA desplegados en AWS. Somos una consultora de TI que, desde hace 6 años, diseña soluciones alineadas a las necesidades de nuestros clientes y crea equipos ágiles para distintas áreas de Infraestructura, Desarrollo de Software y Unidades de Negocio. Acompañamos a clientes de servicios financieros, seguros, retail y gobierno, apoyando la ejecución end-to-end mediante metodologías ágiles, foco en calidad y prácticas de seguridad. En este rol, nos enfocamos en construir agentes y capacidades productivas (RAG, tool use, orquestación e integraciones) con infraestructura como código y observabilidad para operación estable.",
+    "functions_headline": "Principales funciones",
+    "functions": "<ul><li>Diseñar y desarrollar agentes de IA y sus herramientas sobre AWS.</li><li>Gestionar bases de conocimiento (Knowledge Bases) para agentes.</li><li>Implementar soluciones utilizando LLMs, RAG y tool use.</li><li>Integrar agentes con APIs, sistemas internos y canales digitales.</li><li>Desarrollar servicios de mensajería e integraciones asíncronas.</li><li>Definir, versionar y mantener prompts, guardrails y memoria de los agentes.</li><li>Evaluar la calidad y el comportamiento de las respuestas generadas.</li><li>Implementar infraestructura como código mediante Terraform.</li><li>Incorporar monitoreo, observabilidad y trazabilidad de agentes.</li><li>Aplicar buenas prácticas de seguridad y gestionar hallazgos derivados de pruebas de seguridad.</li></ul>",
+    "benefits_headline": "Beneficios",
+    "benefits": "<div><p>En BC Tecnología promovemos un ambiente de trabajo colaborativo que valora el compromiso y el aprendizaje constante. Nuestra cultura se orienta al crecimiento profesional a través de la integración y el intercambio de conocimientos entre equipos.</p><p>Contarás con modalidad híbrida en Las Condes, que permite combinar flexibilidad del trabajo remoto con colaboración presencial para un mejor equilibrio y dinamismo laboral.</p><p>Participarás en proyectos innovadores con clientes de alto nivel y sectores diversos, en un entorno que fomenta la inclusión, el respeto y el desarrollo técnico y profesional.</p></div>",
+    "desirable_headline": "Deseable",
+    "desirable": "<ul><li>Experiencia con AgentCore.</li><li>Conocimiento de frameworks como Strands Agents o LangGraph.</li><li>Integraciones con canales digitales, por ejemplo WhatsApp Business.</li><li>Experiencia con evaluación automatizada de agentes.</li><li>Diseño de soluciones multi-tenant.</li><li>Experiencia con CI/CD y contenedores.</li></ul>",
+    "remote": false,
+    "remote_modality": "hybrid",
+    "remote_zone": null,
+    "countries": [
+     "Chile"
+    ],
+    "lang": "lang_not_specified",
+    "category_name": "Machine Learning & AI",
+    "perks": [],
+    "min_salary": 2800,
+    "max_salary": 3000,
+    "published_at": 1795127932,
+    "response_time_in_days": {
+     "min": null,
+     "max": null
+    },
+    "applications_count": 25,
+    "location_regions": {
+     "data": []
+    },
+    "location_tenants": {
+     "data": []
+    },
+    "location_cities": {
+     "data": [
+      {
+       "id": 1,
+       "type": "location_city"
+      }
+     ]
+    },
+    "modality": {
+     "data": {
+      "id": 1,
+      "type": "modality"
+     }
+    },
+    "seniority": {
+     "data": {
+      "id": 4,
+      "type": "seniority"
+     }
+    },
+    "tags": {
+     "data": [
+      {
+       "id": 18,
+       "type": "tag"
+      },
+      {
+       "id": 629,
+       "type": "tag"
+      },
+      {
+       "id": 1617,
+       "type": "tag"
+      },
+      {
+       "id": 1947,
+       "type": "tag"
+      },
+      {
+       "id": 36809,
+       "type": "tag"
+      },
+      {
+       "id": 36838,
+       "type": "tag"
+      },
+      {
+       "id": 39641,
+       "type": "tag"
+      },
+      {
+       "id": 73587,
+       "type": "tag"
+      }
+     ]
+    },
+    "company": {
+     "data": {
+      "id": "bctecnologia",
+      "type": "company",
+      "attributes": {
+       "name": "BC Tecnología",
+       "description": "Somos una consultora de TI con personal experto en diferentes áreas de tecnología.",
+       "long_description": "<p>Somos una consultora de Servicios IT. Administramos portafolio, desarrollamos proyectos, realizamos outsourcing y selección de profesionales.</p><p>Creamos equipos de trabajos ágiles para áreas de Infraestructura Tecnología, Desarrollo de Software y Unidades de Negocio, en clientes de servicios financieros, seguros, retail y gobierno.</p><p>Desde hace 6 años diseñamos soluciones acorde a las necesidades de nuestros clientes. Nuestras principales áreas de negocio son:</p><p>- Consultoría y diseño de soluciones.<br>- Formación de equipos de trabajo, outsourcing de personal.<br>- Desarrollo de proyectos.<br>- Servicios de soporte y administración IT </p><p>Tenemos un enfoque claro en el cliente, metodologías ágiles, cambio organizacional y desarrollo de productos. </p>",
+       "projects": "<div>En BC Tecnología gestionamos portafolios, desarrollamos proyectos y ofrecemos servicios de outsourcing y selección de profesionales para clientes de sectores como servicios financieros, seguros, retail y gobierno. Participarás en iniciativas estratégicas de transformación digital para LATAM Airlines, una organización líder en la industria aeronáutica, en un entorno que combina trabajo remoto con presencia ocasional en oficina. Serás parte de la Gerencia de Arquitectura, colaborando en la definición de la arquitectura empresarial y su evolución ante cambios tecnológicos y de negocio, asegurando alineación con la estrategia corporativa y con estándares de gobernanza.</div>",
+       "benefits": "<div>En BC Tecnología promovemos un ambiente de trabajo colaborativo que valora el compromiso y el aprendizaje constante. Nuestra cultura se orienta al crecimiento profesional a través de la integración y el intercambio de conocimientos entre equipos.</div><div>La modalidad híbrida que ofrecemos, ubicada en Las Condes, permite combinar la flexibilidad del trabajo remoto con la colaboración presencial, facilitando un mejor equilibrio y dinamismo laboral.</div><div>Participarás en proyectos innovadores con clientes de alto nivel y sectores diversos, en un entorno que fomenta la inclusión, el respeto y el desarrollo técnico y profesional.</div>",
+       "web": "http://www.bctecnologia.com",
+       "twitter": "",
+       "github": "",
+       "facebook": "",
+       "angellist": "",
+       "country": "CL",
+       "response_time_in_days": {
+        "min": 5,
+        "max": 19
+       },
+       "logo": "https://getonbrd-prod.s3.amazonaws.com/uploads/users/logo/9458/Copia_de_logo.png"
+      }
+     }
+    }
+   },
+   "links": {
+    "public_url": "https://www.getonbrd.com/jobs/ai-engineer-aws-bc-tecnologia-santiago"
+   }
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "per_page": 10,
+  "total_pages": 4
+ }
+}

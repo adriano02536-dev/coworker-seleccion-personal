@@ -1,0 +1,192 @@
+{
+ "comments": "21/08/2026: Cursor pagination is now available and is the preferred way to page through the feed. Pass the nextCursor value from each response back as ?cursor=. It is faster than offset and will never return the same job twice. The offset parameter is deprecated and will be removed in a future release. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+ "updatedAt": 1795993294,
+ "offset": 0,
+ "limit": 20,
+ "totalCount": 120013,
+ "nextCursor": "MjAyNi0xMS0yOVQyMjo1MToxMi45Mjk2NzVafDI1OTU3MzU",
+ "jobs": [
+  {
+   "title": "Complaints TL (Mat Cover)",
+   "excerpt": "Complaints Team Leader Complaints, UK - Remote Overview We are seeking an experienced and dynamic Complaints Team Leader to join our fast-growing consumer finance fintech company.",
+   "companyName": "Evergreen Finance London",
+   "companySlug": "evergreen-finance-london",
+   "companyLogo": "",
+   "employmentType": "Contractor",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "United Kingdom"
+   ],
+   "timezoneRestrictions": [
+    0
+   ],
+   "categories": [
+    "Complaints-Team-Leader",
+    "Complaints-Manager",
+    "Customer-Complaints-Manager",
+    "Complaints-Operations-Manager"
+   ],
+   "parentCategories": [],
+   "description": "<h3>Complaints Team Leader</h3><h3>Complaints, UK - Remote</h3><h3>Overview</h3><p>We are seeking an experienced and dynamic Complaints Team Leader  to join our fast-growing consumer finance fintech company. This is a crucial, fully remote role where you will be instrumental in leading and managing our complaints team to ensure all customer complaints are handled fairly, effectively, and in full compliance with regulatory guidelines. The ideal candidate will possess a strong background in the financial services sector and proven expertise in root cause analysis to identify systemic issues and drive process improvements. As a strong people manager, you will be responsible for coaching, developing, and overseeing the team's performance. The role requires a detail-oriented individual with excellent communication skills who can work independently while collaborating closely with various departments to ensure the best possible outcomes for all parties.</p><h3>Key responsibilities</h3><ul>\n<li>Lead and manage the complaints team.</li>\n<li>Conduct root cause analysis to identify systemic problems and propose process improvements to deliver good customer outcomes and reduce complaint volumes.</li>\n<li>Track the entire complaints journey, ensuring root cause analysis loops are tracked and closed with clear actionable owners.</li>\n<li>Produce and present management information packs related to complaints, including volumes, Financial Ombudsman Service complaints, claims management activity, and complaints redress.</li>\n<li>Implement and maintain effective processes and procedures for handling customer complaints.</li>\n<li>Ensure that all complaints are handled in accordance with relevant FCA regulations (including DISP) and industry standards.</li>\n<li>Work closely with other departments to resolve complaints and encourage staff to recognise and deal with customer complaints to improve overall outcomes. You will be a strong communicator with internal stakeholders such as compliance and other operational teams.</li>\n<li>Provide training and support to the complaints team to ensure they have the necessary skills and knowledge to handle customer complaints effectively. You will have strong people management skills, including the ability to coach and manage the performance and output of the team.</li>\n<li>Assess and respond to escalated complaints and queries from the Financial Ombudsman Service</li>\n</ul><h3>Your skills &amp; experience</h3><h3>Essential</h3><ul>\n<li>Proven experience in a Complaints Management role within the consumer finance industry.</li>\n<li>Strong leadership and management skills, with a focus on coaching and developing team members.</li>\n<li>Excellent communication and interpersonal skills, with the ability to liaise effectively with internal and external stakeholders.</li>\n<li>Strong problem-solving and analytical skills, with a focus on root cause analysis.</li>\n<li>Thorough understanding of relevant FCA regulation (including DISP) an",
+   "pubDate": 1795993294,
+   "expiryDate": 1801177293,
+   "applicationLink": "https://himalayas.app/companies/evergreen-finance-london/jobs/complaints-tl-mat-cover?utm_source=api",
+   "guid": "https://himalayas.app/companies/evergreen-finance-london/jobs/complaints-tl-mat-cover"
+  },
+  {
+   "title": "Physics Expert - AI Trainer (Turkey)",
+   "excerpt": "• Location: Remote • Type: Contract / Part-time • Commitment: 20 to 40 hours per week • Compensation: Up to 40 USD / hr • Project duration: 2 months, with potential extension About the role We create high-quality STEM training data for frontier AI models.",
+   "companyName": "Anyone AI",
+   "companySlug": "anyone-ai",
+   "companyLogo": "https://cdn-images.himalayas.app/fl0ygu2g0zwwth6l6hugr7cf8z4l",
+   "employmentType": "Contractor",
+   "minSalary": 40,
+   "maxSalary": 40,
+   "salaryPeriod": "hourly",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "Turkey"
+   ],
+   "timezoneRestrictions": [
+    3
+   ],
+   "categories": [
+    "Physics-Expert",
+    "AI-Trainer",
+    "STEM-Content-Development",
+    "Technical-Content-Creator",
+    "Curriculum-Designer"
+   ],
+   "parentCategories": [
+    "Data Science"
+   ],
+   "description": "<ul>\n<li><p><strong>Location:</strong> Remote</p></li>\n<li><p><strong>Type:</strong> Contract / Part-time</p></li>\n<li><p><strong>Commitment:</strong> 20 to 40 hours per week</p></li>\n<li><p><strong>Compensation:</strong> Up to 40 USD / hr</p></li>\n<li><p><strong>Project duration:</strong> 2 months, with potential extension</p></li>\n</ul><h3><strong>About the role</strong></h3><p>We create high-quality STEM training data for frontier AI models. Our data is used directly in training and evaluation pipelines at leading AI labs to improve model reasoning in technical domains.</p><p><strong>We are looking for experts in Physics</strong> to design rigorous, deterministic problems that are genuinely challenging for state-of-the-art AI systems. Each problem must have exactly one verifiable correct answer and be submitted together with a complete, verified solution.</p><h3><strong>What you’ll do</strong></h3><ul>\n<li><p>Design advanced physics problems for frontier AI training and evaluation</p></li>\n<li><p>Create deterministic problems with exactly one correct answer</p></li>\n<li><p>Write complete, verified solutions and clearly document the reasoning process</p></li>\n<li><p>Develop problems that test deep physical reasoning and multi-step analysis, not just memorization</p></li>\n<li><p>Where relevant, use Python or specialized tools to build simulations, models, or computational workflows</p></li>\n<li><p>Ensure all outputs are technically precise, reproducible, and well-written in English</p></li>\n</ul><h3><strong>What we’re looking for</strong></h3><ul>\n<li><p><strong>Master’s, or PhD in Physics or a closely related field</strong></p></li>\n<li><p>Strong research or industry experience involving theoretical, experimental, or computational physics</p></li>\n<li><p>Strong Python skills; comfort with scientific libraries such as numpy, scipy, or similar</p></li>\n<li><p>Solid understanding of modeling, simulation, numerical methods, and multi-step problem solving</p></li>\n<li><p>Ability to design original, difficult problems that reflect real physics workflows</p></li>\n<li><p>Excellent attention to detail and technical writing skills in English</p></li>\n</ul><h3><strong>Nice to have</strong></h3><ul>\n<li><p>Experience with simulation tools or domain-specific physics software (e.g., finite element tools, circuit simulators, symbolic systems)</p></li>\n<li><p>Background in areas such as computational physics, statistical mechanics, electromagnetism, quantum mechanics, or related fields</p></li>\n<li><p>Experience evaluating model reasoning, benchmarking, or designing technical assessments</p></li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1795993273,
+   "expiryDate": 1801177272,
+   "applicationLink": "https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-turkey?utm_source=api",
+   "guid": "https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-turkey"
+  },
+  {
+   "title": "Practicante en Product Management",
+   "excerpt": "About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with a wide range of flexible payment options designed to give customers more choice, accessibility, and a smarter overall experience.",
+   "companyName": "Sezzle",
+   "companySlug": "sezzle",
+   "companyLogo": "https://cdn-images.himalayas.app/msn8v1zvo0nlp8wuupf8ev3axelq",
+   "employmentType": "Intern",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "monthly",
+   "seniority": [
+    "Entry-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Colombia"
+   ],
+   "timezoneRestrictions": [
+    -5
+   ],
+   "categories": [
+    "Product-Management",
+    "Product-Intern",
+    "Payments-Product-Management",
+    "Fintech-Product",
+    "Entry-Level-Product"
+   ],
+   "parentCategories": [
+    "Product"
+   ],
+   "description": "<h3>About <a href=\"https://himalayas.app/companies/sezzle\">Sezzle</a>:</h3><p>With a mission to financially empower the next generation, <a href=\"https://himalayas.app/companies/sezzle\">Sezzle</a> is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with a wide range of flexible payment options designed to give customers more choice, accessibility, and a smarter overall experience. We're not just transforming payments; we're redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we're building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you're excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at <a href=\"https://himalayas.app/companies/sezzle\">Sezzle</a> and help create the future of shopping!</p><h3>About the Role:</h3><p>We are seeking a curious, driven, and thoughtful Product Intern to join our Payments &amp; Fees team. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a growing team, with abundant prospects for career advancement.</p><p>If you want to truly understand how fintech works, there's no better place to start than payments — and no better seat than product. The Payments &amp; Fees team sits at the intersection of technology, data, and business, working with payment processors, payment method providers, and cross-functional partners across the company. As a product intern here, you won't be watching from the sidelines. You'll be in the room (or the channel) where decisions get made, picking up context fast and contributing to a team that moves quickly and takes its craft seriously.</p><p>You'll support the product manager across a high-throughput environment: helping keep the backlog organized, digging into data to understand payment flows, and working alongside an efficient and technically sharp engineering team, as well as Design and Data teams. Product management is one of those rare roles where no two days look the same — you're constantly context-switching between technical conversations, business problems, and user needs, and that's exactly what makes it exciting.</p><h3>What You'll Do:</h3><h3>Ticket Management &amp; Product Support</h3><ul><li>Assist the product manager in drafting, organizing, and tracking tickets for changes and improvements to the payments service. Help ensure work is well-documented, properly prioritized, and moving through the backlog. Follow up on status and surface blockers when needed.</li></ul><h3>Context Gathering &amp; Stakeholder Support</h3><ul><li>Help the product manager stay on top of inputs from multiple stakeholders by gathering background context, summarizing key information",
+   "pubDate": 1795993273,
+   "expiryDate": 1801177272,
+   "applicationLink": "https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management?utm_source=api",
+   "guid": "https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management"
+  },
+  {
+   "title": "Sr. Data Center Controls Account Executive",
+   "excerpt": "Build your best future with the Johnson Controls team!",
+   "companyName": "Johnson Controls",
+   "companySlug": "johnson-controls",
+   "companyLogo": "https://cdn-images.himalayas.app/1vrcxswc8try8ns7tx3slgdhtbyv",
+   "employmentType": "Full Time",
+   "minSalary": 120000,
+   "maxSalary": 175000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "Account-Executive",
+    "Sales-Executive",
+    "Technical-Sales-Executive",
+    "Construction-Sales-Manager"
+   ],
+   "parentCategories": [
+    "Sales"
+   ],
+   "description": "<p><b>Build your best future with the <a href=\"https://himalayas.app/companies/johnson-controls\">Johnson Controls</a> team!</b></p><p>As a global leader in smart, healthy, and sustainable buildings, our mission is to reimagine the performance of buildings to serve people, places, and the planet. Join a winning team that enables you to build your best future!</p><br><p>Our teams are uniquely positioned to support a multitude of industries across the globe. You will have the opportunity to develop yourself through meaningful work projects and learning opportunities. We strive to provide our employees with an experience focused on supporting their physical, financial, and emotional wellbeing.</p><br><p>Become a member of the <a href=\"https://himalayas.app/companies/johnson-controls\">Johnson Controls</a> family and thrive in an empowering company culture where your voice and ideas will be heard – your next great opportunity is just a few clicks away!</p><br><h3>What we offer</h3><p>·       <b>Competitive base salary</b> and a comprehensive bonus program.</p><p>·       <b>Three weeks paid vacation in a calendar year</b>/holidays/sick time/three PTO days in a calendar year.</p><p>·       <b>Comprehensive benefits package</b> including 401K, medical, dental, and vision care -<b> Available day one.</b></p><p>·       Extensive product and on the <b>job/cross training opportunities</b></p><p>·       Encouraging and <b>collaborative team environment</b></p><p>·       Dedication to safety through our <b>Zero Harm policy</b></p><p>·       <b>Providing</b> Scheduling and management <b>support.</b></p><p>·       <b>JCI Employee discount programs </b>(The Loop by Perk Spot)</p><br><p><b>Check us Out: </b><b>A Day in Life at JCI!</b></p><h3>What you will do</h3><p><a href=\"https://himalayas.app/companies/johnson-controls\">Johnson Controls</a> is hiring a Datacenter Controls Account Executive to join our Building Systems North America business at <a href=\"https://himalayas.app/companies/johnson-controls\">Johnson Controls</a>. Get ready to sell high level technology integration solutions to general contractors, mechanical contractors, architects, engineers and building owners on new construction projects specific to the data center vertical market! We are looking for a seasoned account executive, construction project executive with a proven track record of success leading and driving these high level technology solutions conversations with executives while visualizing and communicating how it will all come together throughout the construction process. </p><br><p>You will support our growing Data Center Market with a specific focus on our controls business and engage in end users and consulting engineers as JCI’s Building Automation technical expert. You will influence end users and engineers controls technology and system architecture that aligns to JCI controls offering. </p><br><p>Developing partnerships with our field sales professionals selling in local markets",
+   "pubDate": 1795993204,
+   "expiryDate": 1801177203,
+   "applicationLink": "https://himalayas.app/companies/johnson-controls/jobs/sr-data-center-controls-account-executive?utm_source=api",
+   "guid": "https://himalayas.app/companies/johnson-controls/jobs/sr-data-center-controls-account-executive"
+  },
+  {
+   "title": "Clinical Lead Project Manager",
+   "excerpt": "Take your career to the next level and lead challenging full-service global clinical research projects, managing the full scope of responsibilities and getting hands-on involvement in every aspect of the study.",
+   "companyName": "PSI CRO",
+   "companySlug": "psi-cro",
+   "companyLogo": "https://cdn-images.himalayas.app/2cr3rz5m8phxhwua5epgzh6arjl7",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Greece"
+   ],
+   "timezoneRestrictions": [
+    2
+   ],
+   "categories": [
+    "Clinical-Project-Manager",
+    "Clinical-Research-Project-Manager",
+    "Clinical-Trial-Manager",
+    "Clinical-Team-Lead",
+    "Clinical-Program-Manager"
+   ],
+   "parentCategories": [
+    "Research & Development"
+   ],
+   "description": "<p>Take your career to the next level and lead challenging full-service global clinical research projects, managing the full scope of responsibilities and getting hands-on involvement in every aspect of the study.</p><p>Remote or Hybrid, <em><strong>please submit your application in English</strong></em></p><h3>Your responsibilities will include:</h3><ul>\n<li>Management of global, multi-center clinical research projects in a variety of therapeutic areas</li>\n<li>Delivery of clinical research projects on time, within budget and in accordance with high quality standards</li>\n<li>Leading and managing multi-functional project teams</li>\n<li>Training, mentoring and coaching project team members</li>\n<li>Being the primary point of contact to client on all project matters</li>\n<li>Attending bid defense meetings, participating in development of proposals and client presentations</li>\n<li>Implementation of company standard practices and compliance with intradepartmental procedures</li>\n</ul><ul>\n<li>Recent clinical research experience in the capacity of project manager or equivalent (e.g. Clinical Trial Manager, Clinical Study Team Lead, etc.)</li>\n<li>Global or regional clinical project management experience, including management of all project services from startup to closure</li>\n<li>Therapeutic experience in oncology, and/or GI , IBD, Ulcerative colitis, Crohn's disease is preferred</li>\n<li>Experience managing Phase II and III clinical projects is preferred</li>\n<li>BSc or MSc in Life Sciences (or similar) or an equivalent combination of education, training &amp; experience</li>\n<li>Excellent communication skills, both written and verbal, with the ability to build strong internal and external stakeholder relationships</li>\n<li>Ability to negotiate confidently</li>\n<li>Team building, resource allocation and organizational skills are essential</li>\n<li><strong>Applications must be submitted in English</strong></li>\n</ul><p>Make the right call and take your career to a whole new level.  Join the company that focuses on its people and invests in their professional development and success.</p><p>PSI is a leading Contract Research Organization with 30 years experience in the industry, offering a perfect balance between stability and innovation to both clients and employees.  We focus on delivering quality and on-time services across a variety of therapeutic indications.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1795993172,
+   "expiryDate": 1801177172,
+   "applicationLink": "https://himalayas.app/companies/psi-cro/jobs/clinical-lead-project-manager?utm_source=api",
+   "guid": "https://himalayas.app/companies/psi-cro/jobs/clinical-lead-project-manager"
+  }
+ ]
+}

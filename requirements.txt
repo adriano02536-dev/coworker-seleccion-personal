@@ -1,0 +1,7 @@
+requests
+selectolax
+polars
+pyyaml
+rapidfuzz
+pytest
+openpyxl
